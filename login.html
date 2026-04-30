@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+<script>
+function loginUser() {
+    // you can add validation here later
+    
+    alert("Login Successful!");
+    
+    // Redirect to homepage
+    window.location.href = "index.html";
+    
+    return false; // stop form from refreshing
+}
+</script>
+<body>
+
+<div class="auth-container">
+    <div class="auth-box">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Login to your account</p>
+
+        <form action="index.html">
+            <div class="input-group">
+                <input type="email" required>
+                <label>Email Address</label>
+            </div>
+
+            <div class="input-group">
+                <input type="password" required>
+                <label>Password</label>
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox"> Remember me</label>
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="auth-btn">Login</button>
+
+            <p class="switch">Don't have an account? 
+                <a href="register.html">Register</a>
+            </p>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
